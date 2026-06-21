@@ -1,0 +1,6 @@
+dependencies:
+  espressif/servo: "~0.1.0"
+  espressif/cjson: "~1.7.19"
+  joltwallet/littlefs: "~1.21.0"
+  georgik/lua: "~5.5.0"
+  nixy4/u8g2: "~0.1.4"

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /c/Users/wanghao/Desktop/esp32_cartoon/morph-link-master-esp32-c3/)",
+      "Read(//c/Users/wanghao/Desktop/esp32_cartoon/morph-link-master-esp32-c3//**)"
+    ]
+  }
+}
